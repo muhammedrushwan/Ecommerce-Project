@@ -1,0 +1,317 @@
+<DOCTYPE html>
+    <html>
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <style>
+                header {
+                    text-align: center;
+                    font-size: 50px;
+                    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                    color:rgb(0, 113, 212);
+                    font-style: oblique;
+                    background-color: rgb(0, 0, 0);
+                    border: 2px solid black;
+                    border-radius: 15px 15px 0px 0px;
+                }
+                header:hover {
+                    color: rgb(170, 191, 226);
+                    font-size: 60px;
+                }
+                
+                nav ul {
+                    display: flex;
+                    flex-direction: row;
+                    list-style-type: none;
+                    margin: 0;
+                    padding: 0;
+                    background-color: rgb(0, 0, 0);
+                }
+                nav li a {
+                    display: block;
+                    color: white;
+                    padding: 14px 16px;
+                    text-decoration: none;
+                    border: 2px solid black;
+                    border-radius: 1px 15px 1px 15px;
+                }
+                nav li a:hover {
+                    background-color: rgb(0, 113, 212);
+                    font-size: 20px;
+                    text-decoration: underline;
+                }
+                main {
+                    padding: 20px;
+                    background-color: rgb(0, 0, 0);
+                    color:aliceblue;
+                    border: 2px solid black;
+                    
+                }
+                span:hover {
+                    color: rgb(0, 113, 212);
+                    font-size: 30px;
+                }
+                span {
+                    text-decoration: underline;
+                    text-align: center;
+                    font-size: px;
+                }
+                section {
+                    margin-bottom: 20px;
+                }  
+                #home {
+                    background-color: rgb(0, 0, 0);
+                    padding: 20px;
+                    border: 2px solid rgb(7, 71, 167);
+                    border-radius: 15px;
+                    font-family: 'Courier New', Courier, monospace;
+                }
+                #skills {
+                    background-color: rgb(7, 71, 167);
+                    border: 2px solid rgb(0, 113, 212);
+                    border-radius: 15px;
+                    h3{
+                        font-size: 25px;
+                    }
+                    h3:hover {
+                        color: rgb(0, 0, 0);
+                        font-size: 30px;
+                    }
+                    li{
+                        font-size: 15px;
+                    }
+                    li:hover {
+                        color: rgb(0, 0, 0);
+                        font-size: 20px;
+                    }
+                }
+                #about{ 
+                    background-color: rgb(0, 0, 0);
+                    padding: 20px;
+                    border: 2px solid rgb(7, 71, 167);
+                    border-radius: 15px;
+                    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                    span{
+                        text-decoration: none;
+                    }
+                    span:hover {
+                        color: rgb(154, 162, 169);
+                        font-size: 15px;
+                    }
+                    h2 {
+                        font-size: 25px;
+                        color: rgb(7, 71, 167)
+                    }
+                    h2:hover {
+                        color: rgb(0, 113, 212);
+                        font-size: 30px;
+                    }
+                    h4 {
+                        color: rgb(50, 106, 189)
+                    }
+                    h5 {
+                        color:aliceblue;
+                    }
+                }
+                #career {
+                    background-color: rgb(0, 0, 0);
+                    padding: 20px;
+                    border: 2px solid rgb(7, 71, 167);
+                    border-radius: 15px;
+                    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                    h2 {
+                        font-size: 25px;
+                        color: rgb(7, 71, 167)
+                    }
+                    h2:hover {
+                        color: rgb(0, 113, 212);
+                        font-size: 30px;
+                    }
+                    span{
+                        text-decoration: none;
+                    }
+                    span:hover{
+                        color: rgb(0, 136, 255);
+                        font-size: 25px;
+                    }
+                }
+                #projects {
+                    background-color: rgb(0, 0, 0);
+                    padding: 20px;
+                    border: 2px solid rgb(7, 71, 167);
+                    border-radius: 15px;
+                    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                    h2 {
+                        font-size: 30px;
+                        color: rgb(7, 71, 167)
+                    }
+                    h2:hover {
+                        color: rgb(0, 113, 212);
+                        font-size: 35px;
+                    }
+                    h4 {
+                        color: rgb(5, 104, 253);
+                        text-decoration: underline;
+                    }
+                    h4:hover {
+                        color: rgb(0, 113, 212);
+                        font-size: 20px;
+                    }
+                }
+                #contact {
+                    background-color: rgb(0, 0, 0);
+                    padding: 20px;
+                    border: 2px solid rgb(7, 71, 167);
+                    border-radius: 15px;
+                    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                    h2 {
+                        font-size: 30px;
+                        color: rgb(7, 71, 167)
+                    }
+                    h2:hover {
+                        color: rgb(0, 113, 212);
+                        font-size: 35px;
+                    }
+                    a {
+                        background-color: rgb(7, 71, 167);
+                        color: white;
+                        text-decoration: none;
+                        padding: 10px 50px;
+                        border-radius: 5px;
+                    }
+                    a:hover {
+                        background-color: rgb(0, 113, 212);
+                        text-decoration: dotted;
+                        border-radius: 30px;
+                    }
+                    #textarea {
+                        width: 100%;
+                        padding: 10px;
+                        border-radius: 5px;
+                        border: 1px solid rgb(7, 71, 167);
+                        background-color: dimgray;
+                    }
+                    #textarea:focus {
+                        background-color: dimgray;
+                    }
+                }
+
+            </style>
+            <body>
+                <header>Personal Portfolio</header>
+                <nav>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#Career">Career</a></li>
+                        <li><a href="#Contact">Contact</a></li>
+                        <li><a href="#Projects">Projects</a></li>
+                    </ul>
+                    </nav>
+                    <main>
+                    <section id="home">
+                        <h2>HI I'm <br><span>Muhammed Rushwan Rasheed</span></h2>
+                        <p>Welcome to my personal portfolio!</p>
+                        <p><sup style="font-size:40px;">Hi</sup>I’m a passionate learner and aspiring
+                            web developer who enjpxoys building simple, useful,
+                            and user-friendly projects. I am developing my skills
+                            in HTML, CSS, JavaScript, and programming through hands-on
+                            work such as calculator applications.</p><br><br>
+                        <p>My journey in technology began with curiosity about how 
+                            web pages are designed and how user interactions are made 
+                            possible. Since then, I have been building my foundation in HTML,
+                            CSS, JavaScript, and programming concepts. I like working on hand
+                            s-on projects, such as calculator applications, because they
+                            help me improve my logic, understand user interfaces, and write
+                            better code.</p>
+                        <section id="skills">
+                        <h3>Skills:</h3>
+                        <ul>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                            <li>Programming</li>
+                            <li>Python</li>
+                            <li>AI&ML</li>
+                        </ul>
+                        </section>
+                    </section>
+                    <section id="about">
+                        <h2>About Me</h2>
+                        <p>I am a dedicated and enthusiastic learner
+                            with a strong interest in web development. I have been
+                            actively learning HTML, CSS, JavaScript, and programming. My
+                            concepts to enhance my skills and create practical 
+                             goal is to become a proficient web developer and
+                            contribute to meaningful projects that make a
+                            positive impact.</p>
+                        <h2>Experience</h2>
+                        <h4>Data Science Intern</h4>
+                        <h5>Company:Evolve Robotics    /       <span> November 2025 - December 2025</span></h5>
+                        <p>During my internship at Evolve Robotics, I had the opportunity to work on
+                            data analysis and machine learning projects. I gained hands-on experience
+                            in data preprocessing, model training, and evaluation. This experience
+                            allowed me to apply my programming skills in a real-world setting and
+                            further develop my understanding of data science concepts.</p>
+                        <h4>Robotics Intern</h4>
+                        <h5>Company:Evolve Robotics    /        <span>June 2025 - July 2025</span></h5>
+                        <p>As a Robotics Intern at Evolve Robotics, I was involved in the development
+                            and testing of robotic systems. I worked on programming microcontrollers,
+                            integrating sensors, and implementing control algorithms. This internship
+                            provided me with valuable insights into the field of robotics and enhanced
+                            my problem-solving skills.</p>
+                        <h4>Web Development Intern</h4>
+                        <h5>Skill Vertex /        <span>January 2024 - March 2024</span></h5>
+                        <p>As a Web Development Intern at Skill Vertex, I was involved in the development
+                            and maintenance of web applications. I worked on designing user interfaces,
+                            implementing responsive layouts, and debugging code. This internship
+                            provided me with valuable experience in web development and enhanced
+                            my understanding of modern web technologies.</p>
+                    </section>
+                    <section id="Career">
+                        <h2>Career</h2>
+                        <p>I am currently seeking opportunities to gain practical experience
+                            in web development. I am open to internships, freelance projects,
+                            or entry-level positions where I can apply my skills and continue
+                            learning from experienced professionals. My goal is to contribute
+                            to real-world projects while further developing my expertise in
+                            web technologies.</p>
+                        <h2>Current Position</h2>
+                        <p>I am currently working as a<span> Full Stack Web Developer</span> at <span>Codescribo </span>Company
+                            , where I am responsible for designing and implementing web applications 
+                            using modern technologies.</p>
+                    </section>  
+                    <section id="Projects">
+                        <h2>Projects</h2>
+                        <p>Here are some of the projects I have worked on:</p>
+                        <h4>Calculator Application</h4>
+                        <p>This is a simple calculator application built using HTML,
+                             CSS, and JavaScript.</p>
+                        <h4>House Price Prediction</h4>
+                        <p>This is a machine learning project aimed at
+                             predicting house prices based on various features.</p> 
+                        <h4>Cardiovascular Disease Prediction</h4>
+                        <p>This is a machine learning project focused on predicting the
+                             risk of cardiovascular diseases based on patient data.</p>
+                        <h4>Body Measurement Analysis</h4>
+                        <p>This is a web application designed to analyze body measurements
+                             and provide insights into health metrics.</p>
+                    </section>
+                    <section id="Contact">
+                        <h2>Contact</h2>
+                        <p>If you would like to get in touch with me, please feel free to 
+                            reach out via email or connect with me on LinkedIn. I am 
+                            open to discussing potential collaborations, job opportunities,
+                            or simply sharing knowledge and experiences in the field of web
+                            development.</p>
+                        <a class="button" href="mailto:muhammed.rushwan@gmail.com">Gmail</a>
+                        <a class="button" href="https://www.linkedin.com/in/muhammed-rushwan-rasheed-3a0b1b1b6/">LinkedIn</a>
+                        <a class="button" href="https://github.com/muhammed-rushwan">GitHub</a>
+                        <a class="button" href="tel:7591944972">Phone</a><br><br>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your message here"></textarea><br><br>
+                        <a class="button">Submit</a>
+                    </section>
+                </main>        
+            </body>
+        </head>
+    </html>

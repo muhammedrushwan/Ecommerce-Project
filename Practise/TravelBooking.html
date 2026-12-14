@@ -1,0 +1,446 @@
+<DOCTYPE html>
+    <html>
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <style>
+                body {
+                    background-color: rgb(255, 255, 255);
+                    color: rgb(0, 0, 0);
+                }
+                .logo {
+                    display: block;
+                }
+                .logo {
+                    width: 100px;
+                    height: auto;
+                    display: block;
+                    border-radius: 15px;
+                }
+                .logo:hover {
+                    transform: scale(1.4);
+                }
+                header {
+                    font-size: 50px;
+                    outline: 2px solid rgb(0, 0, 0);
+                    border-radius: 15px;
+                    display: flex;
+                    align-items: center;
+                    background-color: transparent;
+                    min-height: 100px;
+                    background-image: url("C:\Users\user\Downloads\Sydney.jpg") center / cover no-repeat;
+                    margin-top: 0;
+                    margin-bottom: 24px;
+                    width: 100%;
+                    height: 100px;
+                    font-weight: bold;
+                    text-align: center;
+                    color: rgb(0, 0, 0);
+                    span1 {
+                        color: green;
+                        font-size: 15px;
+                    }
+                }
+                section {
+                    margin-bottom: 14px;
+                }
+                nav ul {
+                    display: flex;
+                    flex-direction: row;
+                    list-style-type: none;
+                    margin: 5px;
+                    padding: auto;
+                    background-color: rgb(253, 253, 253);
+                    border-radius: 15px 0px 15px 15px;
+                        
+                }
+                
+                nav ul li {
+                    margin: 5px;
+                    align-items: flex-start;
+                }
+                nav li a {
+                    display: block;
+                    padding: 5px;
+                    text-decoration: none;
+                    color: rgb(0, 0, 0);
+                    outline: 2px solid green  ;
+                    background-color: white;
+                    border-radius: 0px 15px 0px 15px;
+                    align-items: flex-start;
+                }
+                nav li a:hover {
+                    background-color: rgb(5, 202, 5);
+                    color: rgb(0, 0, 0);
+                    transition: background-color 1.0s ease;
+                }
+                #signin {
+                    display: flex;
+                    justify-content: flex-end;
+                    align-items: center;
+                    size: 50px;
+                }
+                
+                .destination-list {
+                   display: grid;
+                   grid-template-columns: repeat(2, minmax(0, 1fr));
+                   gap: 5px;
+                }
+
+                .destination-cards img {
+                   width: 100%;
+                   height: 240px;
+                   object-fit: cover;
+                }
+                .card {
+                    width: 95%;
+                    margin: 10px;
+                    padding: 10px;
+                    border: 1px solid #ccc;
+                    cursor: pointer;
+                    border-radius: 10px;
+                    text-align: center;
+                    img {
+                        width: 100%;
+                        height: auto;
+                        border-radius: 5px;
+                    }
+                }
+                .card:hover {
+                    transform: scale(1.05);
+                    transition: transform 0.3s ease;
+                    width: 130%;
+                    background-color: rgb(185, 185, 185);
+                    img {
+                        width: 100%;
+                        height: auto;
+                        border-radius: 5px;
+                    }
+                }
+                h3 {
+                    text-align: center;
+                    color: rgb(0, 0, 0);
+                    background-color: green;
+                    border-radius: 10px;
+                    width:auto;
+                    height:auto;
+                    padding:10px;
+                }
+                h3:hover {
+                    background-color: #04c742;
+                    font-size: 25px;
+                }
+                .search-bar {
+                    display: flex;
+                    max-width: 400px;
+                    border: 2px solid #168a3b;
+                    border-radius: 24px;
+                    overflow: hidden;
+                }
+
+                .search-bar input {
+                    flex: 1;
+                    min-width: 0;
+                    padding: 12px 16px;
+                    border: 0;
+                    outline: 0;
+                }
+
+                .search-bar button {
+                    padding: 12px 20px;
+                    border: 0;
+                    background: #168a3b;
+                    color: white;
+                    cursor: pointer;
+                }
+                form {
+                    width: 100%;
+                    height: auto;
+                    font-size: 20px;
+                    text-align: center;
+                    background-color: rgb(255, 255, 255);
+                    outline: 5px solid rgb(0, 0, 0);
+                    padding: 10px;
+                }
+                #booking-form {
+                    width: 100%;
+                    height: auto;
+                    font-size: 20px;
+                    text-align: center;
+                    background-color: rgb(255, 255, 255);
+                    outline: 5px solid rgb(0, 0, 0);
+                    padding: 10px;
+                }
+                #booking-form:focus {
+                    outline: 2px solid rgb(0, 0, 0);
+                    background-color: rgb(255, 255, 255);
+                    width: 100%;
+                    height: auto;
+                }
+                #price-calculation {
+                    width: 100%;
+                    height: auto;
+                    font-size: 20px;
+                    text-align: center;
+                    background-color: rgb(255, 255, 255);
+                    outline: 5px solid rgb(0, 0, 0);
+                    padding: 10px;
+                }
+                input[type="button"] {
+                    width: 10px 10px;
+                    height: auto;
+                    font-size: 16px;
+                    background-color: green;
+                    padding: 10px 10px;
+                    border-radius: 10px;
+                }
+                input[type="button"]:hover {
+                    width: 10px 10px;
+                    height: auto;
+                    font-size: 16px;
+                    background-color: rgb(5, 206, 5);
+                    padding: 10px 10px;
+                    border-radius: 15px;
+                }
+                input[type="submit"] {
+                    width: 10px 10px;
+                    height: auto;
+                    font-size: 16px;
+                    background-color: green;
+                    padding: 10px 10px;
+                    border-radius: 10px;
+                }
+                input[type="submit"]:hover {
+                    width: 10px 10px;
+                    height: auto;
+                    font-size: 16px;
+                    background-color: rgb(3, 205, 3);
+                    padding: 10px 10px;
+                    border-radius: 15px;
+                }
+                input[type="reset"] {
+                    width: 10px 10px;
+                    height: auto;
+                    font-size: 16px;
+                    background-color: green;
+                    padding: 10px 10px;
+                    border-radius: 10px;
+                }
+                input[type="reset"]:hover {
+                    width: 10px 10px;
+                    height: auto;
+                    font-size: 16px;
+                    background-color: rgb(5, 207, 5);
+                    padding: 10px 10px;
+                    border-radius: 15px;
+                }
+                a {
+                    background-color:green;
+                    color: white;
+                    text-decoration: none;
+                    padding: 10px 50px;
+                    border-radius: 5px;
+                    margin: 10px;
+                    outline: 1px solid black;
+                }
+                a:hover {
+                    background-color: rgb(0, 201, 0);
+                    text-decoration: dotted;
+                    border-radius: 30px;
+                }
+            </style>
+            <body>
+                
+                <header><img src="C:\Users\user\Downloads\Gemini_Generated_Image_xjzsdyxjzsdyxjzs.png" alt="Zia Logo" class="logo"><span>Zia <span1>Bookings</span1></span>
+                </header>
+                <nav>
+                    <ul>
+                        <li><a href="#destination-cards">Destination Cards</a></li>
+                        <li><a href="#search-destinations">Search Destinations</a></li>
+                        <li><a href="#booking-form">Booking Form</a></li>
+                        <li><a href="#price-calculation">Price Calculation</a></li>
+                        <li><a href="#About">About</a></li>
+                        <li><a href="#signin">Sign In/Sign Up</a></li>
+                    </ul>
+                </nav>
+                <main>
+                    <section id="destination-cards">
+                        <h3>Select Your Destination</h3>
+                        <div class="destination-list">
+                        <div class="card">
+                            <img src="C:\Users\user\Downloads\48868991397_36e1680e44_w.jpg" alt="Destination 1">
+                            <h4>Dubai</h4>
+                            <p>Dubai is a lively city in the United Arab Emirates,
+                                known for its striking skyscrapers, including the Burj Khalifa,
+                                and its modern shopping malls. You can also explore traditional
+                                markets, sandy beaches, and desert landscapes nearby. It blends
+                                contemporary city life with Emirati culture and is a popular
+                                destination for visitors.Description of Destination 1.</p>
+                        </div>
+                        <div class="card">
+                            <img src="C:\Users\user\Downloads\22306569363_9920d79c8f_m.jpg" alt="Destination 2">
+                            <h4>Tokyo</h4>
+                            <p>Tokyo is Japan’s busy capital, where modern skyscrapers and 
+                                bright shopping districts sit alongside peaceful temples and
+                                traditional gardens. Visitors can explore areas like Shibuya
+                                and Asakusa, try Japanese foods, and experience the city’s
+                                excellent trains and seasonal cherry blossoms..</p>
+                        </div>
+                        <div class="card">
+                            <img src="C:\Users\user\Downloads\21492575611_3afa8ba076_m.jpg"alt="Destination 3">
+                            <h4>Paris</h4>
+                            <p>Paris, the capital of France, is known for its iconic landmarks
+                                like the Eiffel Tower, Louvre Museum, and Notre-Dame Cathedral.
+                                Visitors can enjoy world-class art, fashion, and cuisine while
+                                strolling along the Seine River and exploring charming neighborhoods.</p>
+                        </div>
+                        <div class="card">
+                            <img src="C:\Users\user\Downloads\Sydney.jpg" alt="Destination 4">
+                            <h4>Sydney</h4>
+                            <p>Sydney, Australia’s largest city, is famous for its stunning harbor,
+                                iconic Sydney Opera House, and beautiful beaches like Bondi and Manly.
+                                Visitors can enjoy outdoor activities, vibrant cultural events, and
+                                explore the city’s diverse neighborhoods.</p>
+                        </div>
+                        </div>
+                        <input type="button" value="Other Choices">
+                    </section>
+                    <section id="search-destinations">
+                        <h3>Search Destinations</h3>
+                        <div class="search-bar">
+                            <input id="destinationSearch" type="search" placeholder="Search Places......">
+                            <button type="button">Search</button>
+                        </div>
+                    </section>
+                    <section id="booking-form">
+                        <h3>Booking Form</h3>
+                        <form id="bookingForm">
+                            <label for="name">Name:</label>
+                            <input type="text" id="name" name="name" required><br><br>
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required><br><br>
+                            <label for="destination">Destination:</label>
+                            <select id="destination" name="destination" required>
+                                <option value="">Select a destination</option>
+                                <option value="Dubai">Dubai</option>
+                                <option value="Tokyo">Tokyo</option>
+                                <option value="Paris">Paris</option>
+                                <option value="Sydney">Sydney</option>
+                            </select><br><br>
+                            <label for="travelDate">Travel Date:</label>
+                            <input type="date" id="travelDate" name="travelDate" required><br><br>
+                            <label for="travelmedium">Travel Medium:</label>
+                            <select id="travelmedium" name="travelmedium" required>
+                                <option value="">Select a travel medium</option>
+                                <option value="Flight">Flight</option>
+                                <option value="Train">Train</option>
+                                <option value="Bus">Bus</option>
+                            </select><br><br>
+                            <input type="submit" value="Book Now">
+                            <input type="reset" value="Clear Form">
+                        </form>
+                        <p id="bookingResult"></p>
+                    </section>
+                    <section id="price-calculation">
+                        <h3>Price Calculation</h3>
+                        <form id="priceForm">
+                            <label for="destinationPrice">Destination:</label>
+                            <select id="destinationPrice" name="destinationPrice" required>
+                                <option value="">Select a destination</option>
+                                <option value="Dubai">Dubai</option>
+                                <option value="Tokyo">Tokyo</option>
+                                <option value="Paris">Paris</option>
+                                <option value="Sydney">Sydney</option>
+                            </select><br><br>
+                            <label for="travelmediumPrice">Travel Medium:</label>
+                            <select id="travelmediumPrice" name="travelmediumPrice" required>
+                                <option value="">Select a travel medium</option>
+                                <option value="Flight">Flight</option>
+                                <option value="Train">Train</option>
+                                <option value="Bus">Bus</option>
+                            </select><br><br>
+                            <label for="numTravelers">Number of Travelers:</label>
+                            <input type="number" id="numTravelers" name="numTravelers" min="1" required><br><br>
+                            <label for="totaldays">Total Days:</label>
+                            <input type="number" id="totaldays" name="totaldays" min="1" required><br><br>
+                            <input type="submit" value="Calculate Price">
+                        </form>
+                        <div id="priceResult"></div>
+                    </section>
+                    <section id="About">
+                        <h3>About</h3>
+                        <p>Zia Bookings is a leading travel booking platform that offers a wide range of
+                            destinations and travel options. Our mission is to make travel planning easy
+                            and convenient for our customers. We provide detailed information about each
+                            destination, including attractions, accommodations, and travel tips. Our
+                            user-friendly interface allows travelers to search for destinations, book trips,
+                            and calculate prices with ease. Whether you're looking for a relaxing beach 
+                            vacation or an adventurous city tour, Zia Bookings has you covered.</p>
+                        <a class="button" href="mailto:muhammed.rushwan@gmail.com">Gmail</a>
+                        <a class="button" href="https://www.linkedin.com/in/muhammed-rushwan-rasheed-3a0b1b1b6/">LinkedIn</a>
+                        <a class="button" href="https://github.com/muhammed-rushwan">GitHub</a>
+                        <a class="button" href="tel:7591944972">Phone</a><br><br>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your message here"></textarea><br><br>
+                        <input type="button" value="Submit">
+                    </section>
+                </main>
+                <script>
+                       const searchInput = document.getElementById("destinationSearch");
+                       const cards = document.querySelectorAll(".card");
+
+                       searchInput.addEventListener("input", function () {
+                          const searchText = searchInput.value.toLowerCase();
+                          cards.forEach(function (card) {
+                            cityName = card.querySelector("h4").textContent.toLowerCase();
+                            card.style.display = cityName.includes(searchText) ? "block" : "none";
+                           });
+                        });
+                        bookingForm.addEventListener("reset", function () {
+                            bookingResult.textContent = " ";
+                        });
+                        const bookingForm = document.querySelector("#bookingForm");
+                        const bookingResult = document.querySelector("#bookingResult");
+                        bookingForm.addEventListener("submit", function (event) {
+                            event.preventDefault();
+                            const destination = document.querySelector("#destination").value;
+                            const travelDate = document.querySelector("#travelDate").value;
+                            const travelMedium = document.querySelector("#travelMedium").value;
+                            bookingResult.textContent = destination + " Is Waiting For You on " + travelDate  ;
+                        });
+
+
+                        const priceForm = document.querySelector("#priceForm");
+                        const priceResult = document.querySelector("#priceResult");
+                        priceForm.addEventListener("submit", function (event) {
+                            event.preventDefault();
+                            const destination = document.querySelector("#destinationPrice").value;
+                            const medium = document.querySelector("#travelmediumPrice").value;
+                            const travelers = Number(document.querySelector("#numTravelers").value);
+                            const days = Number(document.querySelector("#totaldays").value);
+                            const dailyRates = {
+                                Dubai: 200,
+                                Tokyo: 350,
+                                Paris: 190,
+                                Sydney: 400
+                            };
+                            const travelCosts = {
+                                Flight: 1000,
+                                Bus: 500,
+                                Train: 250,
+                            };
+                            const commisson = {
+                                  Flight: 200 ,
+                                  Train: 300,
+                                  bus: 400
+                            };
+                            const total = (dailyRates[destination]* days + travelCosts[medium])* travelers + commisson[medium];
+                            priceResult.textContent = "Estimated Total: $" + total ; 
+                        });
+
+
+
+                </script>
+            </body>
+        </head>
+
+    </html>

@@ -1,0 +1,57 @@
+<DOCTYPE html>
+    <html>
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <link rel="stylesheet" href="style.css">
+            <body>
+                <h1>Student Management</h1>
+                <h3>Enter The Student Details</h3>
+                <section id="details" >
+                    <label for="name">Name:</label>
+                    <input type="textbox" id="name" name="Name">
+                    <label for="class">Class:</label>
+                    <input type="textbox" id="class" name="Class">
+                    <label for="division">Division:</label>
+                    <input type="textbox" id="division" name="Division">
+                    <label for="age" >Age:</label>
+                    <input type="textbox" id="age" name="Age">
+                    <label for="email">Email Id:</label>
+                    <input type="textbox" id="email" name="emailid">
+                    <label for="roll-number">Roll Number:</label>
+                    <input type="textbox" id="roll-number" name="Roll Number">
+                    <label for="grade">Grade:</label>
+                    <input type="textbox" id="grade" name="Grade">
+                    <input type="submit" value="Submit">
+                </section>
+
+                <section id="search">
+                    <h3>Search Student</h3>
+                    <div class="search">
+                            <input id="search" type="search" placeholder="Search Student......">
+                            <button type="button">Search</button>
+                        </div>
+                </section>
+                <section id="dispaly">
+                    <h3>Student Details</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Class</th>
+                                <th>Division</th>
+                                <th>Age</th>
+                                <th>Email Id</th>
+                                <th>Roll Number</th>
+                                <th>Grade</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="studentsdd"></tbody>
+                    </table>
+                </section>
+                <script src="Script.js"></script>
+            </body>
+        </head>
+    </html>
+</DOCTYPE>
